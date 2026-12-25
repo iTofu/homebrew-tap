@@ -1,8 +1,8 @@
 class Agyq < Formula
   desc "Local multi-account quota viewer for Antigravity CLI"
   homepage "https://github.com/iTofu/agyq"
-  url "https://github.com/iTofu/agyq/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "125d166de72f36e4c2de1aec424252b9559e389c0f4b2793d4bb05828f79ff85"
+  url "https://github.com/iTofu/agyq/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "adb7a5226c2680cbfd350b45279349adb106112790753cdd822b3abebef13f35"
   license "MIT"
 
   depends_on "rust" => :build
